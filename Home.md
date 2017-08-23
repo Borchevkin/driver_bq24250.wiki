@@ -12,6 +12,7 @@
 1. [Simplicity Studio](https://www.silabs.com/products/development-tools/software/simplicity-studio)
 
 ## Fuel Tank MKII Battery BoosterPack Plug-In Module
+1. [Страница продукта Fuel Tank BoosterPack](http://www.ti.com/tool/boostxl-batpakmkii)
 1. [Юзер гайд на модуль](http://www.ti.com/lit/ug/slau618/slau618.pdf)
 2. [Quick Start Guide](http://www.ti.com/lit/ml/slau619/slau619.pdf)
 3. [Даташит на BQ2425x](http://www.ti.com/lit/ds/symlink/bq24253.pdf)
@@ -27,7 +28,7 @@
 * J4.34. CE
 
 ## EFM32 Wonder Gecko Starter Kit
-1. [Странница продукта EFM32WG-STK3800](https://www.silabs.com/products/development-tools/mcu/32-bit/efm32-wonder-gecko-starter-kit)
+1. [Страница продукта EFM32WG-STK3800](https://www.silabs.com/products/development-tools/mcu/32-bit/efm32-wonder-gecko-starter-kit)
 2. [EFM32 Wonder Gecko Starter Kit User Guide](https://www.silabs.com/documents/public/user-guides/efm32wg-stk3800-ug.pdf)
 3. [Wonder Gecko Reference Manual](https://www.silabs.com/documents/public/reference-manuals/EFM32WG-RM.pdf)
 
