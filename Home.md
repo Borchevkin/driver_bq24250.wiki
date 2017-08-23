@@ -9,4 +9,4 @@
 2. EFM32 Wonder Gecko
 
 ## Ссылки для скачивания софта:
-1.[Simplicity Studio](https://www.silabs.com/products/development-tools/software/simplicity-studio)
+1. [Simplicity Studio](https://www.silabs.com/products/development-tools/software/simplicity-studio)
