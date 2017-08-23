@@ -42,3 +42,4 @@
 
 * I2C1_SDA <-> PC4
 * I2C1_SCL <-> PC5
+* GND <-> GND
