@@ -18,13 +18,13 @@
 
 ### Распиновка BQ24250 в модуле Fuel Tank BoosterPack
 
-*J1.9. I2C SCL
-*J1.10. I2C SDA
-*J4.39. INT
-*J4.38. Charge
-*J4.36. EN2
-*J4.35. EN1
-*J4.34. CE
+* J1.9. I2C SCL
+* J1.10. I2C SDA
+* J4.39. INT
+* J4.38. Charge
+* J4.36. EN2
+* J4.35. EN1
+* J4.34. CE
 
 ## EFM32 Wonder Gecko Starter Kit
 1.[Производитель отладочной платы](https://www.silabs.com/products/development-tools/mcu/32-bit/efm32-wonder-gecko-starter-kit)
