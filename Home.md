@@ -31,3 +31,6 @@
 2. [EFM32 Wonder Gecko Starter Kit User Guide](https://www.silabs.com/documents/public/user-guides/efm32wg-stk3800-ug.pdf)
 3. [Wonder Gecko Reference Manual](https://www.silabs.com/documents/public/reference-manuals/EFM32WG-RM.pdf)
 
+### Характеристики EFM32 Wonder Gecko Starter Kit
+
+
