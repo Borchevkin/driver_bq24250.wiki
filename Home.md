@@ -3,7 +3,7 @@
 
 Данная вики посвящена проекту driver_bq2425x, реализующему драйвер BQ2425x.
 
-## Используемые модули в тестовом проекте:
+## Модули, используемые в тестовом проекте:
 
 1. Fuel Tank MKII Battery BoosterPack Plug-In Module, включающий в себя BQ24250
 2. EFM32 Wonder Gecko Starter Kit
