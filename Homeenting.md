@@ -1,7 +1,7 @@
 # Welcome to the driver_bq2425x wiki!
   
 
-This wiki dedicates to a project driver_bq2425x -  implemention of driver BQ2425x.
+This wiki is dedicated to a project driver_bq2425x -  implementation of driver BQ2425x.
 
 ## Modules which were used in test project:
 
@@ -35,7 +35,7 @@ This wiki dedicates to a project driver_bq2425x -  implemention of driver BQ2425
 ### Characteristics of EFM32 Wonder Gecko Starter Kit
 
 * Microcontroller - EFM32WG990F256
-* Power - 3.3 В
+* Voltage - 3.3 В
 
 ## Pins of test project
 Format: [Function] <-> [Pin EFM32]
