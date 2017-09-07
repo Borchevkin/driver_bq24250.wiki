@@ -35,7 +35,7 @@ This wiki is dedicated to a project driver_bq2425x -  implementation of driver B
 ### Characteristics of EFM32 Wonder Gecko Starter Kit
 
 * Microcontroller - EFM32WG990F256
-* Voltage - 3.3 В
+* Voltage - 3.3 V
 
 ## Pins of test project
 Format: [Function] <-> [Pin EFM32]
