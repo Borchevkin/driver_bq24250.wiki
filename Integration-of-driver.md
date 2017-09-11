@@ -16,9 +16,9 @@ Connect BQ2425x with microcontroller using next pins:
 
 For the driver it is necessary to implement a number of functions for its operation with the following signatures (function names can be changed):
 
-* `void BQ2425x_WriteReg(uint8_t addr, uint8_t reg_offset, uint8_t data)` - функция записи в регистр.
+* `void BQ2425x_WriteReg(uint8_t addr, uint8_t reg_offset, uint8_t data)` - function for writing data in register.
 
-* `uint8_t BQ2425x_ReadReg(uint8_t addr, uint8_t reg_offset)` - функция чтения значений регистра.
+* `uint8_t BQ2425x_ReadReg(uint8_t addr, uint8_t reg_offset)` - function for reading the values ​​of registers.
 
 ## 3. Initialization of driver
 
@@ -37,7 +37,7 @@ bq2425x.ReadReg = BQ2425x_ReadReg;
 
 Typically, the `bq2425x` variable must be in the global scope for convenience with the driver.
 
-## 4. BQ2425x - реализация чтения значений регистров
+## 4. BQ2425x - implementation of reading the values ​​of registers
 
-Чтение значений всех семи регистров BQ2425x происходит с помощью функции `BQ2425x_GetAllStates(&bq2425x);`, где
-* `&bq2425x` - адрес инициализированной переменной типа `bq2425x_t`
+Reading the values ​​of all seven registers BQ2425x occurs using the function `BQ2425x_GetAllStates(&bq2425x);`, where:
+* `&bq2425x` - address of an initialized variable of type `bq2425x_t`
