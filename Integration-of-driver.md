@@ -1,8 +1,8 @@
 Driver includes 2 files:
 
-* ***driver_bq2425x.h***
+* ***bq2425x.h***
 
-* ***driver_bq2425x.c***
+* ***bq2425x.c***
 
 ## 1. Physical connection
 
